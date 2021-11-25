@@ -15,4 +15,4 @@
 
 ![This is the image of my Chinni](https://github.com/pragnabc/User-assistance-Pragna/blob/main/Chinni.jpg)
 
-[prgna.416@gmail.com](mailto@pragna.416@gmail.com)
+[prgna.416@gmail.com](mailtopragna.416@gmail.com)
